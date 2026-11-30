@@ -1,3 +1,5 @@
+lease-env-60099a2c6a4e31b17dc3a06c895f85f4
+
 lease-env-01de0785f527acb00842e61a057cb2cb
 
 https://gitcode.com/Ascend/torchcomms_npu/actions/runs/15b9e9700f7b42028484b25c448b2aa9
