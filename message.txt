@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/a42d218ca0e04514afeb48912626f58c?list_page=1
+
 lease-env-60099a2c6a4e31b17dc3a06c895f85f4
 
 lease-env-01de0785f527acb00842e61a057cb2cb
