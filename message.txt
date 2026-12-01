@@ -1,4 +1,4 @@
-https://gitcode.com/openlibing/resource-deploy-core/pull/136  我写了一版设计方案，帮忙看下，基本上就是拿 调用接口的 源ip去反查runner，然后调apiServer获取tolerantions
+https://gitcode.com/Ascend/MindSpeed-Bridge/actions/runs/9932a6cd5971428997054c79d9eec1e3/job/5417625fedca4481a3473ef8d389219a
 
 https://gitcode.com/Ascend/MindSpeed-LLM/actions/runs/45d1d09c369f4bf2a884b28d78862eed/job/a445c57843eb48748e6b544b9e7715a5
 
