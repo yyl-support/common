@@ -1,3 +1,6 @@
+https://gitcode.com/ComputingActionTest/MindCluster-lhf/actions/runs/3346bc54f16945b2a8d9a8991e5959f5/job/9d258e93e3c0443bb079d64ee69dd1e3
+alpine:latest、openeuler/openeuler:24.03-lts，昱林麻烦这两个镜像源也帮忙在ascend_infra/base这里弄下，支持"linux/amd64"和"linux/arm64"的
+
 https://gitcode.com/solcao/BlueRegionUsage
 
 https://gitcode.com/Ascend/MindSpeed-Bridge/actions/runs/9932a6cd5971428997054c79d9eec1e3/job/5417625fedca4481a3473ef8d389219a
