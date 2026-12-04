@@ -1,5 +1,9 @@
-我理解是不需要修改代码的
-handover-profile 留空，自然就没那个逻辑了
+cpu：https://gitcode.com/ComputingActionTest/torchft-ascend/actions/runs/b65fb5ea2c6043efaa807b6326d9aab1/job/56b5273838bf4aad92359f0b797c6b88
+npu：https://gitcode.com/ComputingActionTest/torchft-ascend/actions/runs/b65fb5ea2c6043efaa807b6326d9aab1/job/05a8aa49e6864c66b96bf449e4b3f5f0
+buildkit构建端一直返回404。 本地访问同一地址是200，构建段访问cargo索引也返回的200，麻烦尹哥帮我看看呗，重试两次了，一次一个小时
+
+
+
 
 1. 现阶段按生命周期不一致做基础支持，联邦调度器不预留资源：这样任务能跑，但调度不是最理想；
 2. 然后我们再一起设计一下，看拆分后的测试任务怎么做成联邦调度器管预留资源，优化调度
