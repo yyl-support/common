@@ -86,3 +86,72 @@ flowchart TD
 - **责任链分析**：不是简单取当前 assignee，而是回溯历史指派与标签规则。
 - **轮值兜底**：无人认领的 Issue 按创建时间分配给当日轮值 maintainer。
 - **发送可选**：未提供 WeLink 凭证时仅生成报告与文案，不发送消息。
+
+
+
+# Issue Reporter 架构图
+
+每日从 Google Sheet 抓取 Issue 列表，筛出未关闭项，按责任人汇总后写入文件并推送到小鲁班。
+
+## 整体流程
+
+```mermaid
+flowchart LR
+    A[定时触发 / 手动执行] --> B[下载表格数据]
+    B --> C[解析数据行]
+    C --> D[过滤：仅保留未关闭]
+    D --> E[按责任人拆分<br/>已分配 / 未分配]
+    E --> F[汇总渲染播报文本]
+    F --> G[写入日期文件]
+    F --> H[推送到小鲁班]
+```
+
+## 模块结构
+
+```mermaid
+flowchart TD
+    MAIN[main.py<br/>程序入口] --> SCHED[scheduler<br/>定时调度]
+    MAIN --> REP[reporter<br/>流程编排]
+
+    REP --> FETCH[fetcher<br/>下载表格]
+    REP --> PARSE[parser<br/>解析数据行]
+    REP --> FILTER[filters<br/>过滤与拆分]
+    REP --> FMT[formatter<br/>汇总渲染]
+    REP --> WRITE[writer<br/>写入文件]
+    REP --> SEND[sender<br/>发送消息]
+    REP --> DUTY[duty<br/>查询当周值班]
+
+    PARSE -.-> COLS[sheet_columns<br/>表格列定义]
+    FILTER -.-> COLS
+    FMT -.-> COLS
+
+    MAIN -.-> CONFIG[config<br/>配置加载]
+    CONFIG -.-> PATHS[paths<br/>路径解析]
+    MAIN -.-> LOG[logging_setup<br/>日志]
+```
+
+## 核心职责
+
+| 模块 | 职责 |
+|---|---|
+| `main.py` | 程序入口，选择单次执行或常驻模式 |
+| `scheduler` | 按配置时间每天触发，失败自动补抓 |
+| `reporter` | 串联一次完整流程 |
+| `fetcher` | 下载表格 CSV |
+| `parser` | 识别有效数据行 |
+| `filters` | 只保留未关闭项，并按责任人分类 |
+| `formatter` | 生成统计与 @责任人 汇总文本 |
+| `writer` | 按日期输出文本文件 |
+| `sender` | 将结果推送到小鲁班 |
+| `duty` | 查询当周值班 maintainer |
+| `sheet_columns` | 维护表格各列的位置定义 |
+
+## 数据来源
+
+- **Issue 跟踪表**：提供 Issue 明细（是否关闭、责任人、状态等）
+- **轮值计划表**：提供当周值班 maintainer
+
+## 输出
+
+- 本地文件：`输出目录/<日期>.txt`
+- 消息推送：小鲁班播报（统计 + 各责任人待跟踪数量）
