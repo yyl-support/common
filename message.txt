@@ -1,3 +1,8 @@
+https://gitcode.com/ComputingActionTest/pytorch_wuyucan/blob/master/.gitcode/workflows/nightly_smoke.yml
+https://gitcode.com/ComputingActionTest/pytorch_wuyucan/actions/workflows/.gitcode%2Fworkflows%2Fnightly-version-pipeline_pytorch_master.yml
+改第一个yml的runs-on，触发第二个链接的workflow
+
+
 agent_1789958590891
 agent_1793774857144
 agent_1794898708139
