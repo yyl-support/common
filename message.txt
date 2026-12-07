@@ -1,3 +1,5 @@
+https://gitcode.com/ComputingActionTest/Ascend-ci-infra/actions/runs/78c6aa5171e844a19cc4ba175e089ad2/job/3b159c79b99941ce88f4ce23e5560277
+
 https://gitcode.com/ComputingActionTest/pytorch_wuyucan/blob/master/.gitcode/workflows/nightly_smoke.yml
 https://gitcode.com/ComputingActionTest/pytorch_wuyucan/actions/workflows/.gitcode%2Fworkflows%2Fnightly-version-pipeline_pytorch_master.yml
 改第一个yml的runs-on，触发第二个链接的workflow
