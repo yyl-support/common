@@ -1,3 +1,5 @@
+API_KEY： arc-KMxRI2D0EYng8MU-JYiCxR8V66IEgACF
+
 https://gitcode.com/ComputingActionTest/pytorch_wuyucan/actions/runs/472d3e84699341a1bc2dfd50a7adc74b
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/a522b0e3a0864acdba6f35e198053327?list_page=1
