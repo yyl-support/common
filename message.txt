@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/a522b0e3a0864acdba6f35e198053327?list_page=1
+
 https://www.openlibing.com/apps/pipelineDetail?pipelineId=309180d5c2904adf942f5678d9356d99&projectId=300057&pipelineRunId=9aa8114c5d77408a9bc709a0561fbd8f&jobRunId=80fe67e14dda44ad87865352cc94376b
 
 https://gitcode.com/ComputingActionTest/Ascend-ci-infra/actions/runs/78c6aa5171e844a19cc4ba175e089ad2/job/3b159c79b99941ce88f4ce23e5560277
