@@ -1,3 +1,12 @@
+
+现状（今天 21:00 复核 6 个集群）：Deployment 里 NPU_RUNTIME_CLASS 都是空值，运行中的 resource-api Pod runtimeClassName 也是空 —— 所以现在建 env 不会被拒，业务正常。
+
+风险点：这个“置空”在 5 个云集群上只存在于现场 Deployment，仓库里没有（只有 hk-001 写进了 Git）。而那 5 个集群的 ArgoCD 都是 automated + selfHeal，一旦同步：
+
+字段被抹掉 → 回落到代码默认值 ascend → 集群没有这个 RuntimeClass → Pod 被 API 拒绝；
+而且影响面比想象大：Pod 型 env 不看卡数（代码 pod_repo.py:915 只判断 if settings.npu_runtime_class），所以连纯 CPU 的 env 也会被拒；VcJob 型是 npu>0 才加（pod_repo.py:1123）。
+实测观察：这些现场改动从 12-07 11:06Z～13:45Z 起，到现在 23～26 小时没被回滚，说明目前确实没触发。但这是“没触发”，不是“不会触发”。
+
 https://gitcode.com/ComputingActionTest/pytorch_wuyucan/actions/runs/77638d9e09274ecd9a8babf3cc28a23d/job/000666eb515b4030b1b311e97e3a04a0
 
 API_KEY： arc-KMxRI2D0EYng8MU-JYiCxR8V66IEgACF
