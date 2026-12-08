@@ -1,3 +1,5 @@
+https://gitcode.com/ComputingActionTest/pytorch_wuyucan/actions/runs/77638d9e09274ecd9a8babf3cc28a23d/job/000666eb515b4030b1b311e97e3a04a0
+
 API_KEY： arc-KMxRI2D0EYng8MU-JYiCxR8V66IEgACF
 
 https://gitcode.com/ComputingActionTest/pytorch_wuyucan/actions/runs/13442dcbf07e4a25bbcfd92edcb9b164/job/cdc6d0d21a824bcf9f070f5f2b679e48
