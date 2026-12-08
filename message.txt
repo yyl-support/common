@@ -1,3 +1,5 @@
+https://gitcode.com/ComputingActionTest/pytorch_wuyucan/actions/runs/472d3e84699341a1bc2dfd50a7adc74b
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/a522b0e3a0864acdba6f35e198053327?list_page=1
 
 https://www.openlibing.com/apps/pipelineDetail?pipelineId=309180d5c2904adf942f5678d9356d99&projectId=300057&pipelineRunId=9aa8114c5d77408a9bc709a0561fbd8f&jobRunId=80fe67e14dda44ad87865352cc94376b
