@@ -1,3 +1,18 @@
+Mindspeed-LLM
+https://gitcode.com/ComputingActionTest/MindSpeed-LLM_0916/actions/runs/ebf9c836c02442b2903b53e6f340213b/job/cc64aea32bbc4cc6a3e0861daf430c6e
+
+DrivingSDK
+https://gitcode.com/ComputingActionTest/DrivingSDK/actions/runs/3b9f8ae2a2c14facb303ee29eb2bd368/job/7c36203b8dc84159a670ca6ba689eda4
+
+Mindspeed-MM
+https://gitcode.com/ComputingActionTest/MindSpeed-MM/actions/runs/5cf3659c95444476bdb11352a7e8f06c/job/d71ee30594b34510b90ac60a6bf1ac7c
+
+Mindspeed
+https://gitcode.com/ComputingActionTest/MindSpeed_0904/actions/runs/ec24e98b40db4eddb5158a5231cd25d1/job/a8c06f39cbf94e5f883a44973b263074
+
+挂在pytest-a2-8机器，标签 [ self-hosted, pytest ,  nightly， npu=8] 下的任务，今天运行全都在pending态呢。是在进行调试吗？
+
+
 python:3.13-slim，昱林麻烦这个镜像源也帮忙在ascend_infra/base这里弄下
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/b520f73d9d2144d2b2590a2954dc4458?list_page=1
