@@ -1,3 +1,9 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/b520f73d9d2144d2b2590a2954dc4458?list_page=1
+msprobe
+https://gitcode.com/Ascend/ci-infra/actions/runs/4a10804e51db464ebc7f4e2a0ae04454?list_page=1
+msprof
+
+
 
 现状（今天 21:00 复核 6 个集群）：Deployment 里 NPU_RUNTIME_CLASS 都是空值，运行中的 resource-api Pod runtimeClassName 也是空 —— 所以现在建 env 不会被拒，业务正常。
 
