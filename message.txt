@@ -1,3 +1,5 @@
+python:3.13-slim，昱林麻烦这个镜像源也帮忙在ascend_infra/base这里弄下
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/b520f73d9d2144d2b2590a2954dc4458?list_page=1
 msprobe
 https://gitcode.com/Ascend/ci-infra/actions/runs/4a10804e51db464ebc7f4e2a0ae04454?list_page=1
