@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/MindSpeed-MM/actions/runs/7387e8060cb04c25bf4f9c766eef457c/job/7fede781c14944bcb8bca2a3d4db1b02
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/0d02c00059374060ae39cd34af38a7f8/job/cb11d798d3b7460c92849bc259599d31?list_page=1
 
 Mindspeed-LLM
