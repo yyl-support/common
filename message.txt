@@ -1,3 +1,10 @@
+MindSpeed-MM：
+https://gitcode.com/ComputingActionTest/MindSpeed-MM/actions/runs/0b62e01527564780b4453b24979d9f0c/job/0de123d370df46d7b88be32d23275711
+
+
+MindSpeed：
+https://gitcode.com/ComputingActionTest/MindSpeed_0904/actions/runs/6d2baa9c19e040f2a4ee8f3a64c5f946/job/d32f03a1d442490fa906ee9410426019
+
 spec:
   nodeSelector:
     kubernetes.io/hostname: ascend910c-01
