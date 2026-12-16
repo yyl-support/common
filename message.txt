@@ -1,3 +1,7 @@
+spec:
+  nodeSelector:
+    kubernetes.io/hostname: ascend910c-01
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/d51731b45ab9413aafd6117ac60670cd
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/1b115610cfb041c58ef27ab162768345
