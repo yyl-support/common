@@ -1,9 +1,12 @@
-MindSpeed-MM：
-https://gitcode.com/ComputingActionTest/MindSpeed-MM/actions/runs/0b62e01527564780b4453b24979d9f0c/job/0de123d370df46d7b88be32d23275711
+https://gitcode.com/ComputingActionTest/MindSpeed-MM/actions/runs/735823301eab465db4934a87677f8a35
+https://gitcode.com/ComputingActionTest/MindSpeed-MM/actions/runs/735823301eab465db4934a87677f8a35/job/4e71028bc40d469bba35d4301c48776a
+
+pytest-a3-16 上没有挂载数据呢
 
 
-MindSpeed：
-https://gitcode.com/ComputingActionTest/MindSpeed_0904/actions/runs/6d2baa9c19e040f2a4ee8f3a64c5f946/job/d32f03a1d442490fa906ee9410426019
+msmemscope：https://gitcode.com/Ascend/ci-infra/actions/runs/5043c32797d042269bc5fb3c3d305a15?list_page=1
+msprobe：https://gitcode.com/Ascend/ci-infra/actions/runs/64f12571b9414844950a38dcfbca3ea8?list_page=1
+msprof：https://gitcode.com/Ascend/ci-infra/actions/runs/c3f3e73c958741a8950b445831899112?list_page=1
 
 spec:
   nodeSelector:
