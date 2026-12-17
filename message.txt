@@ -1,3 +1,5 @@
+ascend950dt-02  177.25.28.1
+
 https://gitcode.com/ComputingActionTest/MindSpeed-MM/actions/runs/735823301eab465db4934a87677f8a35
 https://gitcode.com/ComputingActionTest/MindSpeed-MM/actions/runs/735823301eab465db4934a87677f8a35/job/4e71028bc40d469bba35d4301c48776a
 
