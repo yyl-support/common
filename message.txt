@@ -7,6 +7,7 @@ pytest-a3-16 上没有挂载数据呢
 msmemscope：https://gitcode.com/Ascend/ci-infra/actions/runs/5043c32797d042269bc5fb3c3d305a15?list_page=1
 msprobe：https://gitcode.com/Ascend/ci-infra/actions/runs/64f12571b9414844950a38dcfbca3ea8?list_page=1
 msprof：https://gitcode.com/Ascend/ci-infra/actions/runs/c3f3e73c958741a8950b445831899112?list_page=1
+msot：https://gitcode.com/Ascend/ci-infra/actions/runs/03f7dfec9a3a4ad081d3bd9a8644abca?list_page=1
 
 spec:
   nodeSelector:
