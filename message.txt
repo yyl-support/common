@@ -1,3 +1,29 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: gitcode-mindstudio-runner-a5
+  namespace: gitcode-runner
+  labels:
+    app: gitcode-mindstudio-runner-a5
+    arc.local/role: executor
+spec:
+  nodeSelector:
+    kubernetes.io/hostname: ascend950dt-02
+    kubernetes.io/arch: arm64
+  automountServiceAccountToken: false
+  containers:
+  - name: main
+    image: swr.cn-southwest-2.myhuaweicloud.com/atlas-ci/mindsdk-agent-nightly:latest
+    imagePullPolicy: IfNotPresent
+    resources:
+      requests:
+        cpu: "1"
+        memory: 2Gi
+      limits:
+        cpu: "8"
+        memory: 16Gi
+
+
 ascend950dt-02  177.25.28.1
 
 https://gitcode.com/ComputingActionTest/MindSpeed-MM/actions/runs/735823301eab465db4934a87677f8a35
