@@ -1,9 +1,4 @@
-msprof：'env_id': '1ease-env-c458a6f2f0b6d2080bb9ab78c32e7e5e', '
-msprobe:;:  {"env_id": "lease-env-1c3a19a9b22a77e2efcb2a9149ad77af', '
-msot：'lease-env-203a281dea487ccd6d23f56ad0807f7c',
-msmemscope：'env_id': "lease-env-62f11f0bd02a9b6f59569caf5bb222b1',
-msserviceprofiler：'env_id': 'lease-env-96d9a3bcf7bb6ab0f2a63fe645255257',
-
+https://gitcode.com/Ascend/ci-infra/actions/runs/30641b9f4369404bacad5f0cb263c00e
 
 ascend950dt-02  177.25.28.1
 
