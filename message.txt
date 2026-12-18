@@ -1,3 +1,8 @@
+云上：{k8s_auth:arc-fxqZJDtt8oipppQt}
+云下：
+scheduler_secret
+{k8s_auth:arc-Gzb5oxEf48L4Uuq9}
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/30641b9f4369404bacad5f0cb263c00e
 https://gitcode.com/Ascend/ci-infra/blob/master/.gitcode/workflows/Nightly_hccl.yml
 
