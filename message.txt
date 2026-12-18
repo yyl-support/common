@@ -1,3 +1,4 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/30641b9f4369404bacad5f0cb263c00e
 https://gitcode.com/Ascend/ci-infra/blob/master/.gitcode/workflows/Nightly_hccl.yml
 
 https://gitcode.com/Ascend/MindIE-Motor/actions/runs/6da138b445eb4270bed5f0f0619d2a26
