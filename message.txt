@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/30641b9f4369404bacad5f0cb263c00e
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/d0506d05ead44fa78a682ce2d5f9de1d?list_page=1
 
 云上：{k8s_auth:arc-fxqZJDtt8oipppQt}
