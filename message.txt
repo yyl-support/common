@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/9f7548e788504dbcae816f71fbf43187?list_page=1
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/e6f8e48584e6408fb4bde8d26d9c0a6a
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/30641b9f4369404bacad5f0cb263c00e
