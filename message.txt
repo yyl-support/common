@@ -1,10 +1,4 @@
-https://gitcode.com/Ascend/ci-infra/actions/runs/d0506d05ead44fa78a682ce2d5f9de1d?list_page=1
-
-https://gitcode.com/Ascend/ci-infra/actions/runs/9f7548e788504dbcae816f71fbf43187?list_page=1
-
-https://gitcode.com/Ascend/ci-infra/actions/runs/e6f8e48584e6408fb4bde8d26d9c0a6a
-
-https://gitcode.com/Ascend/ci-infra/actions/runs/30641b9f4369404bacad5f0cb263c00e
+https://gitcode.com/Ascend/DrivingSDK/actions/runs/c838e1fb263b40b1b7e8e7602725f539/job/8dd6ef8181874185bedccfe52de9e015
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/d0506d05ead44fa78a682ce2d5f9de1d?list_page=1
 
