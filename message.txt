@@ -1,4 +1,15 @@
-没有一个完善的集群测试环境，方便我们测试多集群调度的情况，尤其是我们现在有多集群联邦调度，如果固定几个集群作为测试集群，我们又没法验证如果有新的集群接入，会出现什么样的情况，
+MindSpeed-LLM：
+https://gitcode.com/ComputingActionTest/MindSpeed-LLM_0916/actions/runs/6f8de447617a40e998aecc8fd8a3ec70?list_page=1
+https://gitcode.com/ComputingActionTest/MindSpeed-LLM_0916/actions/runs/6f2c76d1bec44f5fb8a33cdeb2ea1625?list_page=1
+DrivingSDK：
+https://gitcode.com/ComputingActionTest/DrivingSDK/actions/runs/79a37421877b40628e347aeee163d302?list_page=1
+https://gitcode.com/ComputingActionTest/DrivingSDK/actions/runs/bed92748ec57463b99130f0ec15dae9e?list_page=1
+MindSpeed-MM:
+https://gitcode.com/ComputingActionTest/MindSpeed-MM/actions/runs/1b58f2d3884f4f40bf15865b84a5c592?list_page=1
+https://gitcode.com/ComputingActionTest/MindSpeed-MM/actions/runs/1fdf96410ae2408a9abef7fcdffed2f5?list_page=1
+MindSpeed:
+https://gitcode.com/ComputingActionTest/MindSpeed_0904/actions/runs/e256b151a73445f69960d5f2b6b75500
+https://gitcode.com/ComputingActionTest/MindSpeed_0904/actions/runs/83fc1c23d6eb44689ae73360df8d625c
 
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/5bcbec9d3dbd43e2a25c95d7295b0b50?list_page=2
