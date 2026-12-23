@@ -1,3 +1,8 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/5bcbec9d3dbd43e2a25c95d7295b0b50?list_page=2
+https://gitcode.com/Ascend/ci-infra/actions/runs/e6d517aa507845dfbe74453d06dc3b09?list_page=1
+https://gitcode.com/Ascend/ci-infra/actions/workflows/.gitcode%2Fworkflows%2FNightly_duo_os.yml?page=1
+https://gitcode.com/Ascend/ci-infra/actions/workflows/.gitcode%2Fworkflows%2FNightly_hccl.yml?page=1
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/0d646c40e54f4719a64fd8d60468db4c/job/9d025aa2f3ce434ab040526ad0608429
 
 https://gitcode.com/Ascend/DrivingSDK/actions/runs/c838e1fb263b40b1b7e8e7602725f539/job/8dd6ef8181874185bedccfe52de9e015
