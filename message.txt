@@ -1,3 +1,5 @@
+https://gitcode.com/ComputingActionTest/ci-infra/actions
+
 https://gitcode.com/Ascend/MindSpeed-MM/actions/runs/aaaaca16990742bf8e6e8c46bf375b5a?list_page=1
 
 https://gitcode.com/ComputingActionTest/slime-ascend_zoudongwei/actions/runs/dadf94d0641a4541bfdd4b095e0dd17e/job/000d77d8a237450ba9ebc9da8f2558c9
