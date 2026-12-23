@@ -1,3 +1,5 @@
+https://gitcode.com/ComputingActionTest/slime-ascend_zoudongwei/actions/runs/dadf94d0641a4541bfdd4b095e0dd17e/job/000d77d8a237450ba9ebc9da8f2558c9
+
 MindSpeed-LLM：
 https://gitcode.com/ComputingActionTest/MindSpeed-LLM_0916/actions/runs/6f8de447617a40e998aecc8fd8a3ec70?list_page=1
 https://gitcode.com/ComputingActionTest/MindSpeed-LLM_0916/actions/runs/6f2c76d1bec44f5fb8a33cdeb2ea1625?list_page=1
