@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/0d646c40e54f4719a64fd8d60468db4c/job/9d025aa2f3ce434ab040526ad0608429
+
 https://gitcode.com/Ascend/DrivingSDK/actions/runs/c838e1fb263b40b1b7e8e7602725f539/job/8dd6ef8181874185bedccfe52de9e015
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/d0506d05ead44fa78a682ce2d5f9de1d?list_page=1
