@@ -1,3 +1,6 @@
+没有一个完善的集群测试环境，方便我们测试多集群调度的情况，尤其是我们现在有多集群联邦调度，如果固定几个集群作为测试集群，我们又没法验证如果有新的集群接入，会出现什么样的情况，
+
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/5bcbec9d3dbd43e2a25c95d7295b0b50?list_page=2
 https://gitcode.com/Ascend/ci-infra/actions/runs/e6d517aa507845dfbe74453d06dc3b09?list_page=1
 https://gitcode.com/Ascend/ci-infra/actions/workflows/.gitcode%2Fworkflows%2FNightly_duo_os.yml?page=1
