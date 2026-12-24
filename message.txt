@@ -1,3 +1,6 @@
+[self-hosted,arch=x86,k8s=public] 
+[self-hosted,pytest,atb,atb_hk=8]
+
 因切换会涉及节点配置重置，会有以下事项需要说明：
 - 1. 节点完全重置
   2. 集群 node 标签完全丢失
