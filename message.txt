@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/88b1337340bd447580cdfe18abaf63b3
+
 https://gitcode.com/Ascend/MindSDK-Multimodal/actions/runs/4d5b93e999f5425aaeadecd773e4a5eb/job/909b55ed01174db289c2e769bad759b2?list_page=1
 
 https://gitcode.com/Ascend/MindSpeed-MM/actions/runs/aaaaca16990742bf8e6e8c46bf375b5a/job/fe0668e9660f48fbac8562e77f3a0372
