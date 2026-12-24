@@ -1,3 +1,5 @@
+https://gitcode.com/ComputingActionTest/slime-ascend_zoudongwei/actions/runs/db916a83b9f043d9b6ffb6af49b2df8d/job/40f31c8758ea4150ae13e4c5ee59bb9f
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/e51f02135c2c42fdad085fc72365361d?list_page=1
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/88b1337340bd447580cdfe18abaf63b3
