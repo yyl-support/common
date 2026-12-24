@@ -1,3 +1,4 @@
+lease-env-ab126-5d9883cb0316134de6e507e097dcfdc5-main-0
 
 https://gitcode.com/ComputingActionTest/mindstudio-ci-linux-cli-public-test/actions/runs/f4eaadebb6604f8fb0c8feebb77578ed/job/29dabc16049f4d8a978373653ba39b62
 
