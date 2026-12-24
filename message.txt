@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/8060b40e672f4f68999e5817ca18f811?list_page=1
+
 [self-hosted,arch=x86,k8s=public] 
 [self-hosted,pytest,atb,atb_hk=8]
 
