@@ -1,3 +1,6 @@
+
+https://gitcode.com/ComputingActionTest/mindstudio-ci-linux-cli-public-test/actions/runs/f4eaadebb6604f8fb0c8feebb77578ed/job/29dabc16049f4d8a978373653ba39b62
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/88b1337340bd447580cdfe18abaf63b3
 https://gitcode.com/Ascend/ci-infra/actions/runs/1b4756ab1d304a2fa2c5681699770ff0/job/e1a2d10fc18243b8b91b77321d3af60c
 https://gitcode.com/Ascend/ci-infra/actions/runs/dca07a5473ae4a89bd309c2920277bb1/job/fef8f62a1a874464ae86f09fdc8a5abe
