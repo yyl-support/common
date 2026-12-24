@@ -1,3 +1,10 @@
+msserviceprofiler:lease-env-54d65c884c691e565ad08376ef967c91
+msprof:lease-env-c5f526b5587244e527dae90c6871706b
+msprobe:lease-env-b4285e9cb2bc75d5a5b36c62b737abee
+msmemscope:lease-env-810a3afcdd6d7b942dedd3bff06c8a45
+msmemscope:lease-env-313e892d10e4c3648f4152a40e7b0d34
+msot:lease-env-2fc6e8326af82721957518ed0f81ed1d
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/8060b40e672f4f68999e5817ca18f811?list_page=1
 
 [self-hosted,arch=x86,k8s=public] 
