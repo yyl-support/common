@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/f401d04ebbde4f5795fcfb51d9ba3009/job/358e447d0fca43919dab36a5bda86193?list_page=1&list_commitInfo=hccl_hcomm
+
 msserviceprofiler:lease-env-54d65c884c691e565ad08376ef967c91
 msprof:lease-env-c5f526b5587244e527dae90c6871706b
 msprobe:lease-env-b4285e9cb2bc75d5a5b36c62b737abee
