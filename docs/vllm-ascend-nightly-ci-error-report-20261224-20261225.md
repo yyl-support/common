@@ -29,6 +29,8 @@
 
 说明：collect-build-info 的失败是缺少对应失败构建的发布报告，属于下游连带失败，不是独立根因；CI-04（#392）的 collect job 为 skipped（未失败）。
 
+> **计数口径（避免 3/4 混淆）**：yum 失败 job 共 **4 条**：CI-02（#395 att1，1 条）、CI-04（#392 att1，1 条）、CI-01（#396 att1，2 条）。含 yum 失败的 attempt 共 **3 个**：CI-01、CI-02、CI-04；这 3 个 attempt 都同时包含 pip 失败 job，因此“纯 yum”attempt 为 **0**。同事报告覆盖 #395 的 1 条，漏报 3 条（#392 1 条 + #396 2 条）。
+
 ### 1.3 15 个 CI 一览
 
 | # | 链接 | Run | attempt | 类别 | 失败 job（根因） |
