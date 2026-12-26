@@ -1,3 +1,6 @@
+https://github.com/vllm-project/vllm-ascend/actions/runs/51844829169/job/160283858320
+
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/2abaa9da4a97447c9c5f68723d5bdb35/job/81988dc285aa4dadb16b206510402c3d?list_page=1
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/f401d04ebbde4f5795fcfb51d9ba3009/job/358e447d0fca43919dab36a5bda86193?list_page=1&list_commitInfo=hccl_hcomm
