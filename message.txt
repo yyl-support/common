@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/8d56ed1b47eb407cafb25130d245b53b/job/b789b575f4804bad93ff327affec16af
+
 https://gitcode.com/Zherphy/testProject/blob/main/metalink-incident-analysis-20261225.md
 
 
