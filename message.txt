@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/DrivingSDK/actions/runs/c838e1fb263b40b1b7e8e7602725f539/job/8dd6ef8181874185bedccfe52de9e015
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/ac0ca78617d04e39a5fe5baa640a09f0?list_page=1&list_commitInfo=atb
 
 https://gitcode.com/ComputingActionTest/MindSpeed-Bridge/actions/runs/8690f2db0486458bb2d064bca730c40a
