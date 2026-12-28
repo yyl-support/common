@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/ac0ca78617d04e39a5fe5baa640a09f0?list_page=1&list_commitInfo=atb
+
 https://gitcode.com/ComputingActionTest/MindSpeed-Bridge/actions/runs/8690f2db0486458bb2d064bca730c40a
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/8d56ed1b47eb407cafb25130d245b53b/job/b789b575f4804bad93ff327affec16af
