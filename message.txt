@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/memfabric_hybrid/actions/runs/99f7835b62bd48df8b23a7144a465faf/job/547891663da8450fb47b738d7a00b0ea
+
 https://gitcode.com/ComputingActionTest/MindAgent-Platform-lhf/actions/runs/4c6f49d15e9c4e22bb0b49be5f21d954/job/dde8ff1bae60443ab5ab465adb65757b?list_page=1&list_event=Manual
 具体执行的是这个yml ：https://gitcode.com/ComputingActionTest/MindAgent-Platform-lhf/blob/master/.gitcode/workflows/.version_image_build.yml
 scripts/build.sh scripts/package.sh 这两个文件会调用到docker相关命令  这块真正的打包是在日构建流水线 
