@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/memfabric_hybrid/actions/runs/be7e4e037dd74b88a7e6b1d4248f33fa/job/c4027806366a4cad92f0eec424c392fd?list_page=1
+
 https://gitcode.com/Ascend/memfabric_hybrid/actions/runs/99f7835b62bd48df8b23a7144a465faf/job/547891663da8450fb47b738d7a00b0ea
 
 https://gitcode.com/ComputingActionTest/MindAgent-Platform-lhf/actions/runs/4c6f49d15e9c4e22bb0b49be5f21d954/job/dde8ff1bae60443ab5ab465adb65757b?list_page=1&list_event=Manual
