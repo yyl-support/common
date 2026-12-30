@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/torchao-ascend/actions/runs/6287cc9b4df04330b9e7ece92712d5ed?list_page=1&list_status=RUNNING 
+
 https://gitcode.com/ComputingActionTest/MindSpeed-LLM_0916/actions/runs/93861518e32e430b8f1ca6163f6c21ba/job/369853bcf04e4589b18302fc1445cd66
 
 3. 与服务端实测吻合：该插件的dist/index.js（blob adc2ec1d08df，2026-12-14提交）在raw.gitcode.com上所有ref均取不到，但git tree中确实存在 —— GitCode blob 服务的索引缺失导致
