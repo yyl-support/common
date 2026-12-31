@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/2577f60a04a54e8698878989f2c62899/job/90831ac286b64a9dbd725971f18c19f0?list_page=1&list_commitInfo=atb
+
 https://gitcode.com/Ascend/MindSDK-Agent/actions/runs/703735b5d1c04796a08292f08d841632/job/64e529b7ca674aa582da23ea56371684?attempt=1  
 
 https://gitcode.com/Ascend/pytorch/actions/runs/b496534f3a2241ed9ca0894d60711e6c/job/24ff78de631645ca8780ca6d93957d8e?list_page=1
