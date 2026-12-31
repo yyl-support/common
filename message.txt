@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/ci-infra/actions/runs/2577f60a04a54e8698878989f2c62899/job/edaedad618ab4fb9a31096d8a61b91b2?list_page=1&list_commitInfo=atb
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/5baf400dac17433f8d7f1fa77fbad277/workflow?list_page=1
 
 https://gitcode.com/ComputingActionTest/ws_ci-infra/actions/runs/2ac1da13be1c4c01a1edcda7ee731724
