@@ -1,3 +1,4 @@
+https://gitcode.com/Ascend/MindIE-SD/actions/runs/840a808a901e48969060c3a7514bcedc/job/d74bebf48a374f0db5c0526d1c8dfd5f
 https://gitcode.com/Ascend/MindIE-SD/actions/runs/840a808a901e48969060c3a7514bcedc/job/0f2243008662480191c27c17c5323bb6  
 
 https://gitcode.com/Ascend/ci-infra/actions/runs/2577f60a04a54e8698878989f2c62899/workflow?list_page=1&list_commitInfo=atb
