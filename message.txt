@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/MindIE-SD/actions/runs/7902454f6cfc4945a4346505dbb57fdb/job/dd46e5630f534f61be61dbd3cb61c171
+
 https://gitcode.com/Ascend/ci-infra/actions/runs/a567010331454c35b93a92b1decfb209
 
 https://gitcode.com/Ascend/MindIE-SD/actions/runs/840a808a901e48969060c3a7514bcedc/job/d74bebf48a374f0db5c0526d1c8dfd5f
