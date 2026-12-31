@@ -1,3 +1,5 @@
+https://gitcode.com/ComputingActionTest/Training-Recipes/actions/runs/06712101b8f948afbc9d2f00635370e3/workflow
+
 https://gitcode.com/ComputingActionTest/pytorch_wjy/actions/runs/52f427a9532946e495e7ccdb75be6e34
 
 https://gitcode.com/ComputingActionTest/MindSpeed-LLM_0916/actions/runs/04be8c65eac744d99670a283adfb7b4a/job/396123ef8bbd4ad3be3e89c6653bfa5d
