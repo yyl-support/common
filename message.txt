@@ -1,3 +1,5 @@
+https://gitcode.com/Ascend/MindSDK-Agent/actions/runs/703735b5d1c04796a08292f08d841632/job/64e529b7ca674aa582da23ea56371684?attempt=1  
+
 https://gitcode.com/Ascend/pytorch/actions/runs/b496534f3a2241ed9ca0894d60711e6c/job/24ff78de631645ca8780ca6d93957d8e?list_page=1
 
 https://gitcode.com/ComputingActionTest/Training-Recipes/actions/runs/06712101b8f948afbc9d2f00635370e3/workflow
